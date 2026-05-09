@@ -1,0 +1,135 @@
+* {
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+
+header {
+    border-bottom: 1px solid #3a3a3c;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(100, 162, 34);
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 5px;
+    max-width: 300px;
+    margin: 15px auto;
+}
+
+#keyboard {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+}
+
+.keyboard-row {
+    display: flex;
+    gap: 6px;
+}
+
+.key {
+    width: 40px;
+    background-color: #bdbebe;
+    color: black;
+    border: none;
+    border-radius: 3px;
+    padding: 15px 12px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    user-select: none;
+}
+
+.key.wide {
+    width: 80px;
+    padding: 15px 20px;
+}
+
+#controls {
+    text-align: center;
+    margin: 15px 0;
+}
+
+#reset {
+    background-color: #538d4e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+#reset:active {
+    transform: scale(0.95);
+}
+
+#reset:hover {
+    background-color: #6aaa64;
+}
+
+#message-container {
+    position: fixed;
+    top: 37%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    pointer-events: none;
+    border-radius: 10px;
+}
+
+.msg {
+    transition: opacity 0.5s ease;
+    background-color: rgb(238, 237, 237);
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    opacity: 1;
+}
+
+.tile {
+    width: 58px;
+    height: 58px;
+    border: 2px solid #3a3a3c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: black;
+}
+
+/* Color States */
+.correct { 
+    background-color: rgb(142, 203, 76); 
+}
+.present { 
+    background-color: #d9c157; 
+}
+.absent { 
+    background-color: #939495; 
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+}
